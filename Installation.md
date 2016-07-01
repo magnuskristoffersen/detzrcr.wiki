@@ -9,7 +9,7 @@ devtools::install_github("magnuskristoffersen/detzrcr")
 To launch the user interface
 
 ```R
-library('detzrcr')
+library("detzrcr")
 run_detzrcr()
 ```
 
