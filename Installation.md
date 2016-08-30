@@ -20,4 +20,4 @@ library("detzrcr")
 run_detzrcr()
 ```
 
-You are now ready to load your data.
+You are now ready to [load your data](https://github.com/magnuskristoffersen/detzrcr/wiki/Required-input-format).
